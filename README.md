@@ -30,3 +30,6 @@ Tuy nhiên, tôi vẫn khuyên bạn nên đọc các tài liệu gốc uy tín 
 <img width="1365" height="730" alt="Capture" src="https://github.com/user-attachments/assets/196776dd-7d26-42ff-aaf7-5e030edbf74a" />
 
 Hãy tải những gì VS Code gợi ý, đặc biệt là phần **Get your runtime ready** — đây là bước cài JDK/runtime để bạn có thể chạy được Java trên VS Code.
+
+- **Cách 2:** Nếu bạn không sử dụng VS Code, thì IDE tôi khuyên bạn nên dùng là **IntelliJ IDEA**. Bạn có thể tải nó qua trang chính thức của **JetBrains**. Còn về JDK bạn hãy tải nó qua trang chủ của Oracle.
+> **Lưu ý:** Nên tải những phiên bản JDK được đánh dấu **LTS**.
